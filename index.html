@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mejora tu Hipoteca | Yazmin Acevedo - Creditaria Alpha</title>
+  <meta name="description" content="Paga menos, vive mejor. Refinancia tu hipoteca hoy con tasas desde 8.80%*. Análisis gratuito con tu último estado de cuenta. Asesoría sin costo por Yazmin Acevedo." />
+  
+  <!-- Etiquetas Open Graph para vista previa atractiva al compartir en WhatsApp -->
+  <meta property="og:title" content="Mejora tu Hipoteca — Tasas desde 8.80%* | Creditaria Alpha" />
+  <meta property="og:description" content="Reduce tu mensualidad, baja tu tasa o gana liquidez. Envíame tu último estado de cuenta y hago tu análisis sin costo. Yazmin Acevedo." />
+  <meta property="og:type" content="website" />
+
+  <!-- Tipografía Google Fonts: Montserrat & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary-dark: #073B4C;
+      --primary-teal: #0C6B82;
+      --accent-teal: #118AB2;
+      --whatsapp-green: #25D366;
+      --whatsapp-dark: #1EBE5D;
+      --bg-light: #F4F8FA;
+      --text-main: #102A36;
+      --text-muted: #526D7A;
+      --white: #FFFFFF;
+      --border-soft: #DCE8EE;
+      --shadow-sm: 0 4px 14px rgba(7, 59, 76, 0.06);
+      --shadow-md: 0 12px 32px rgba(7, 59, 76, 0.12);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text-main);
+      background-color: var(--bg-light);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .brand-title {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ================= HEADER ================= */
+    header {
+      background-color: var(--white);
+      border-bottom: 1px solid var(--border-soft);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      padding: 14px 0;
+    }
+
+    .nav-wrapper {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 1.5px;
+      color: var(--primary-teal);
+      line-height: 1.1;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 3px;
+      color: var(--primary-dark);
+      margin-top: 2px;
+    }
+
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--whatsapp-green);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 10px 18px;
+      border-radius: 50px;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+      box-shadow: 0 4px 12px rgba(37, 211, 102, 0.28);
+    }
+
+    .header-cta:hover {
+      background-color: var(--whatsapp-dark);
+      transform: translateY(-1px);
+    }
+
+    /* ================= HERO SECTION ================= */
+    .hero {
+      background: linear-gradient(135deg, #FFFFFF 0%, #E8F3F7 100%);
+      padding: 48px 0 64px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: rgba(12, 107, 130, 0.1);
+      color: var(--primary-teal);
+      font-weight: 700;
+      font-size: 0.82rem;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 7px 14px;
+      border-radius: 50px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.5vw, 3.25rem);
+      font-weight: 800;
+      line-height: 1.12;
+      color: var(--primary-dark);
+      margin-bottom: 12px;
+    }
+
+    .hero h1 span {
+      color: var(--primary-teal);
+      display: block;
+    }
+
+    .hero-subtitle {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      margin-bottom: 26px;
+      max-width: 540px;
+    }
+
+    /* Rate Highlight Box (Inspirado en el banner de la imagen) */
+    .rate-banner {
+      display: inline-flex;
+      align-items: stretch;
+      background-color: var(--white);
+      border: 2px solid var(--primary-dark);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      margin-bottom: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .rate-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 20px;
+      background-color: var(--white);
+      color: var(--primary-dark);
+    }
+
+    .rate-left-text {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 0.95rem;
+      line-height: 1.2;
+      text-transform: uppercase;
+    }
+
+    .rate-right {
+      background-color: var(--primary-dark);
+      color: var(--white);
+      padding: 12px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .rate-number {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .rate-number sup {
+      font-size: 1.1rem;
+    }
+
+    .rate-terms {
+      font-size: 0.68rem;
+      opacity: 0.85;
+      margin-top: 4px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .btn-whatsapp-lg {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background-color: var(--whatsapp-green);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.05rem;
+      padding: 16px 28px;
+      border-radius: var(--radius-md);
+      transition: all 0.2s ease;
+      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.32);
+    }
+
+    .btn-whatsapp-lg:hover {
+      background-color: var(--whatsapp-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--white);
+      color: var(--primary-dark);
+      border: 1.5px solid var(--primary-dark);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.98rem;
+      padding: 15px 24px;
+      border-radius: var(--radius-md);
+      transition: all 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--primary-dark);
+      color: var(--white);
+    }
+
+    /* Hero Right Card: Simulador Rápido */
+    .simulator-card {
+      background-color: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border-soft);
+    }
+
+    .sim-header {
+      background-color: var(--primary-dark);
+      color: var(--white);
+      padding: 16px 20px;
+      border-radius: var(--radius-md);
+      margin-bottom: 22px;
+      text-align: center;
+    }
+
+    .sim-header h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .sim-header p {
+      font-size: 0.82rem;
+      color: #A8D5E2;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--primary-dark);
+      margin-bottom: 8px;
+    }
+
+    .form-group label span {
+      font-weight: 800;
+      color: var(--primary-teal);
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--primary-teal);
+      cursor: pointer;
+      height: 6px;
+    }
+
+    select {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border-soft);
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--primary-dark);
+      background-color: var(--bg-light);
+    }
+
+    .sim-result {
+      background-color: #EBF5F8;
+      border-radius: var(--radius-md);
+      padding: 16px;
+      text-align: center;
+      margin: 20px 0;
+      border: 1px dashed var(--primary-teal);
+    }
+
+    .sim-result-label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .sim-result-value {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin: 4px 0;
+    }
+
+    .sim-result-note {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .btn-sim-wa {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background-color: var(--primary-teal);
+      color: var(--white);
+      border: none;
+      padding: 14px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-sim-wa:hover {
+      background-color: var(--primary-dark);
+    }
+
+    /* ================= BENEFICIOS (4 PILARES) ================= */
+    .benefits {
+      padding: 64px 0;
+      background-color: var(--white);
+    }
+
+    .section-title {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 42px;
+    }
+
+    .section-title span {
+      color: var(--primary-teal);
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+    }
+
+    .section-title h2 {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      color: var(--primary-dark);
+      margin-top: 6px;
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
+
+    .benefit-card {
+      background-color: var(--bg-light);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 28px 22px;
+      text-align: center;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .benefit-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      background-color: var(--white);
+    }
+
+    .benefit-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background-color: var(--white);
+      border: 2px solid var(--primary-teal);
+      color: var(--primary-teal);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 18px;
+    }
+
+    .benefit-card h3 {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      line-height: 1.3;
+    }
+
+    .benefit-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* ================= CÓMO FUNCIONA (ESTADO DE CUENTA) ================= */
+    .process-section {
+      padding: 64px 0;
+      background-color: var(--bg-light);
+    }
+
+    .cta-box {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, #0B5569 100%);
+      border-radius: 24px;
+      padding: 44px;
+      color: var(--white);
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 32px;
+      align-items: center;
+      box-shadow: var(--shadow-md);
+    }
+
+    .cta-box h2 {
+      font-size: clamp(1.5rem, 3vw, 2.1rem);
+      line-height: 1.25;
+      margin-bottom: 14px;
+    }
+
+    .cta-box h2 span {
+      color: #64DFDF;
+    }
+
+    .cta-box p {
+      font-size: 1.05rem;
+      color: #DCEFF5;
+      margin-bottom: 24px;
+    }
+
+    .steps-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .step-item {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 16px;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .step-num {
+      display: inline-block;
+      background-color: #64DFDF;
+      color: var(--primary-dark);
+      font-weight: 800;
+      font-size: 0.8rem;
+      padding: 2px 10px;
+      border-radius: 20px;
+      margin-bottom: 8px;
+    }
+
+    .step-item h4 {
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+    }
+
+    .step-item p {
+      font-size: 0.82rem;
+      margin-bottom: 0;
+      color: #CBE4EC;
+    }
+
+    .cta-right {
+      background-color: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      text-align: center;
+    }
+
+    .cta-right-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #64DFDF;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .cta-right h3 {
+      font-size: 1.25rem;
+      margin-bottom: 18px;
+    }
+
+    /* ================= TARJETA DE CONTACTO ASESORA ================= */
+    .advisor-section {
+      padding: 64px 0 80px;
+      background-color: var(--white);
+    }
+
+    .advisor-card {
+      max-width: 860px;
+      margin: 0 auto;
+      background-color: var(--primary-dark);
+      color: var(--white);
+      border-radius: 24px;
+      padding: 36px 40px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .advisor-info {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .advisor-avatar {
+      width: 74px;
+      height: 74px;
+      border-radius: 50%;
+      background-color: var(--primary-teal);
+      border: 3px solid #64DFDF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .advisor-details h3 {
+      font-size: 1.55rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .advisor-role {
+      color: #64DFDF;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+    }
+
+    .advisor-tag {
+      font-size: 0.85rem;
+      color: #CBE4EC;
+      margin-top: 6px;
+    }
+
+    .advisor-contact {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+    }
+
+    .wa-direct-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background-color: var(--whatsapp-green);
+      color: var(--white);
+      text-decoration: none;
+      padding: 14px 24px;
+      border-radius: 16px;
+      font-weight: 700;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .wa-direct-btn:hover {
+      background-color: var(--whatsapp-dark);
+      transform: translateY(-2px);
+    }
+
+    .wa-direct-text {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+    }
+
+    .wa-direct-text small {
+      font-size: 0.75rem;
+      font-weight: 500;
+      opacity: 0.95;
+    }
+
+    .wa-direct-text strong {
+      font-size: 1.15rem;
+      letter-spacing: 0.5px;
+    }
+
+    /* ================= FOOTER ================= */
+    footer {
+      background-color: #042530;
+      color: #9BB8C4;
+      padding: 32px 0;
+      font-size: 0.82rem;
+      text-align: center;
+    }
+
+    footer p {
+      max-width: 780px;
+      margin: 0 auto 10px;
+    }
+
+    footer a {
+      color: #64DFDF;
+      text-decoration: none;
+    }
+
+    /* ================= BOTÓN FLOTANTE WHATSAPP ================= */
+    .floating-wa {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background-color: var(--whatsapp-green);
+      color: var(--white);
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.45);
+      z-index: 999;
+      transition: transform 0.2s ease;
+      text-decoration: none;
+    }
+
+    .floating-wa:hover {
+      transform: scale(1.08);
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+      .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .cta-box {
+        grid-template-columns: 1fr;
+        padding: 32px 24px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .benefits-grid {
+        grid-template-columns: 1fr;
+      }
+      .steps-list {
+        grid-template-columns: 1fr;
+      }
+      .advisor-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 28px 20px;
+      }
+      .advisor-info {
+        flex-direction: column;
+      }
+      .advisor-contact {
+        align-items: center;
+        width: 100%;
+      }
+      .wa-direct-btn {
+        width: 100%;
+        justify-content: center;
+      }
+      .rate-banner {
+        width: 100%;
+        justify-content: space-between;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="#" class="brand-logo" aria-label="Creditaria Alpha">
+        <!-- Logotipo geométrico Creditaria en SVG -->
+        <svg width="42" height="42" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="4" y="4" width="52" height="52" stroke="#0C6B82" stroke-width="5"/>
+          <rect x="15" y="15" width="30" height="30" stroke="#0C6B82" stroke-width="4.5"/>
+          <path d="M26 26H45V34H26V26Z" fill="#FFFFFF"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">CREDITARIA®</span>
+          <span class="brand-sub">ALPHA</span>
+        </div>
+      </a>
+
+      <a href="https://wa.me/525514076550?text=Hola%20Yazmin%2C%20me%20interesa%20recibir%20asesor%C3%ADa%20para%20mejorar%20mi%20hipoteca." target="_blank" rel="noopener" class="header-cta">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+        <span>Contactar Asesora</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO PRINCIPAL -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge-pill">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          Tu hipoteca puede trabajar mejor para ti
+        </div>
+
+        <h1>
+          MEJORA TU HIPOTECA
+          <span>PAGA MENOS, VIVE MEJOR</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Refinancia hoy tu crédito hipotecario actual con los principales bancos de México. Comparamos todas las opciones por ti <strong>sin costo de asesoría</strong>.
+        </p>
+
+        <!-- Banner de Tasa 8.80% -->
+        <div class="rate-banner">
+          <div class="rate-left">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#0C6B82" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            <div class="rate-left-text">Tasas<br>Desde</div>
+          </div>
+          <div class="rate-right">
+            <div class="rate-number">8.80%<sup>*</sup></div>
+            <div class="rate-terms">*Aplican términos y condiciones</div>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="https://wa.me/525514076550?text=Hola%20Yazmin%2C%20te%20comparto%20mi%20%C3%BAltimo%20estado%20de%20cuenta%20hipotecario%20para%20que%20me%20ayudes%20con%20el%20an%C3%A1lisis%20gratuito." target="_blank" rel="noopener" class="btn-whatsapp-lg">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            Solicitar Análisis Gratis
+          </a>
+          <a href="#beneficios" class="btn-secondary">Ver Beneficios</a>
+        </div>
+      </div>
+
+      <!-- SIMULADOR INTERACTIVO -->
+      <div class="simulator-card">
+        <div class="sim-header">
+          <h3>Simulador Rápido de Mejora</h3>
+          <p>Estima cuánto podrías ahorrar al mejorar tu tasa</p>
+        </div>
+
+        <div class="form-group">
+          <label>Saldo actual de tu hipoteca: <span id="saldoLabel">$1,500,000 MXN</span></label>
+          <input type="range" id="saldoRange" min="400000" max="8000000" step="100000" value="1500000" />
+        </div>
+
+        <div class="form-group">
+          <label>Tasa de interés actual aprox.: <span id="tasaLabel">11.5%</span></label>
+          <input type="range" id="tasaRange" min="9.5" max="14.5" step="0.25" value="11.5" />
+        </div>
+
+        <div class="form-group">
+          <label>Plazo restante estimado:</label>
+          <select id="plazoSelect">
+            <option value="10">10 años</option>
+            <option value="15" selected>15 años</option>
+            <option value="20">20 años</option>
+          </select>
+        </div>
+
+        <div class="sim-result">
+          <div class="sim-result-label">Ahorro estimado total en intereses</div>
+          <div class="sim-result-value" id="ahorroTotal">$468,500 MXN</div>
+          <div class="sim-result-note" id="ahorroMensual">Reducción estimada de ~$2,600 MXN al mes con tasa ref. 8.80%</div>
+        </div>
+
+        <button type="button" class="btn-sim-wa" onclick="enviarSimulacionWhatsApp()">
+          <span>Enviar este cálculo a Yazmin por WhatsApp</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFICIOS (4 PILARES DE LA IMAGEN) -->
+  <section id="beneficios" class="benefits">
+    <div class="container">
+      <div class="section-title">
+        <span>Refinancia hoy y aprovecha</span>
+        <h2>Al mejorar tu hipoteca puedes:</h2>
+      </div>
+
+      <div class="benefits-grid">
+        <!-- Beneficio 1 -->
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="19" y1="5" x2="5" y2="19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/><path d="M17 7v5m0 0l-2-2m2 2l2-2"/></svg>
+          </div>
+          <h3>Obtener una tasa más baja</h3>
+          <p>Aprovecha las tasas competitivas del mercado actual y deja de pagar intereses excesivos de años anteriores.</p>
+        </div>
+
+        <!-- Beneficio 2 -->
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M9 16l2 2 4-4"/></svg>
+          </div>
+          <h3>Reducir el plazo de tu crédito</h3>
+          <p>Mantén una mensualidad cómoda mientras terminas de pagar tu casa años antes de lo planeado.</p>
+        </div>
+
+        <!-- Beneficio 3 -->
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3>Disminuir tu pago mensual</h3>
+          <p>Libera flujo de efectivo cada mes para mejorar tu calidad de vida y dar respiro a tus finanzas familiares.</p>
+        </div>
+
+        <!-- Beneficio 4 -->
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3>Ganar liquidez para tus proyectos</h3>
+          <p>Obtén recursos adicionales garantizados por tu propiedad para remodelar, invertir o consolidar deudas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LLAMADO A LA ACCIÓN: SOLO ESTADO DE CUENTA -->
+  <section class="process-section">
+    <div class="container">
+      <div class="cta-box">
+        <div>
+          <h2>
+            <span>SOLO NECESITO TU ÚLTIMO ESTADO DE CUENTA</span> DE TU HIPOTECA ACTUAL
+          </h2>
+          <p>
+            Y yo me encargo de hacerte el análisis comparativo entre los principales bancos de México, sin compromiso y sin costo para ti.
+          </p>
+
+          <div class="steps-list">
+            <div class="step-item">
+              <span class="step-num">Paso 1</span>
+              <h4>Envía tu estado</h4>
+              <p>Compárteme por WhatsApp tu último estado de cuenta hipotecario.</p>
+            </div>
+            <div class="step-item">
+              <span class="step-num">Paso 2</span>
+              <h4>Analizo opciones</h4>
+              <p>Comparamos tasas, CAT y gastos notariales en distintos bancos.</p>
+            </div>
+            <div class="step-item">
+              <span class="step-num">Paso 3</span>
+              <h4>Ahorra y mejora</h4>
+              <p>Te acompaño en cada firma hasta activar tu nueva hipoteca.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-right">
+          <div class="cta-right-badge">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            Acompañamiento en cada paso
+          </div>
+          <h3>¿Listo para saber cuánto puedes ahorrar?</h3>
+          <a href="https://wa.me/525514076550?text=Hola%20Yazmin%2C%20quiero%20enviarte%20mi%20%C3%BAltimo%20estado%20de%20cuenta%20para%20revisar%20si%20puedo%20mejorar%20mi%20hipoteca." target="_blank" rel="noopener" class="btn-whatsapp-lg" style="width: 100%;">
+            Enviar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TARJETA DE CONTACTO DE ASESORA -->
+  <section class="advisor-section">
+    <div class="container">
+      <div class="advisor-card">
+        <div class="advisor-info">
+          <div class="advisor-avatar">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+          <div class="advisor-details">
+            <h3>Yazmin Acevedo</h3>
+            <div class="advisor-role">Asesora Hipotecaria • Creditaria Alpha</div>
+            <div class="advisor-tag">Atención personalizada • Trámite y asesoría sin costo</div>
+          </div>
+        </div>
+
+        <div class="advisor-contact">
+          <a href="https://wa.me/525514076550?text=Hola%20Yazmin%2C%20vi%20tu%20informaci%C3%B3n%20de%20Creditaria%20Alpha%20y%20me%20gustar%C3%ADa%20cotizar%20una%20mejora%20de%20hipoteca." target="_blank" rel="noopener" class="wa-direct-btn">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            <div class="wa-direct-text">
+              <small>Escríbeme directo por WhatsApp</small>
+              <strong>+52 55 1407 6550</strong>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <div class="container">
+      <p>
+        <strong>Creditaria® Alpha</strong> — Franquicia autorizada de <a href="https://www.creditaria.com.mx/" target="_blank" rel="noopener">Creditaria México</a>.
+      </p>
+      <p>
+        *Tasa anual fija desde 8.80% sujeta a evaluación crediticia, historial en Buró de Crédito, aforo y políticas vigentes de cada institución financiera participante. Los cálculos mostrados en el simulador son únicamente informativos y no representan una oferta vinculante.
+      </p>
+    </div>
+  </footer>
+
+  <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+  <a href="https://wa.me/525514076550?text=Hola%20Yazmin%2C%20me%20interesa%20mejorar%20mi%20hipoteca." target="_blank" rel="noopener" class="floating-wa" aria-label="Chatear por WhatsApp con Yazmin Acevedo">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+  </a>
+
+  <!-- SCRIPT DEL SIMULADOR -->
+  <script>
+    const saldoRange = document.getElementById('saldoRange');
+    const tasaRange = document.getElementById('tasaRange');
+    const plazoSelect = document.getElementById('plazoSelect');
+
+    const saldoLabel = document.getElementById('saldoLabel');
+    const tasaLabel = document.getElementById('tasaLabel');
+    const ahorroTotalEl = document.getElementById('ahorroTotal');
+    const ahorroMensualEl = document.getElementById('ahorroMensual');
+
+    const formatMXN = (num) => {
+      return '$' + Math.round(num).toLocaleString('es-MX') + ' MXN';
+    };
+
+    const calcularPagoMensual = (monto, tasaAnual, anios) => {
+      const r = (tasaAnual / 100) / 12;
+      const n = anios * 12;
+      return monto * (r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+    };
+
+    function actualizarSimulador() {
+      const saldo = parseFloat(saldoRange.value);
+      const tasaActual = parseFloat(tasaRange.value);
+      const anios = parseInt(plazoSelect.value);
+      const tasaNueva = 8.80;
+
+      saldoLabel.textContent = formatMXN(saldo);
+      tasaLabel.textContent = tasaActual.toFixed(2) + '%';
+
+      const pagoActual = calcularPagoMensual(saldo, tasaActual, anios);
+      const pagoNuevo = calcularPagoMensual(saldo, tasaNueva, anios);
+
+      const difMensual = Math.max(0, pagoActual - pagoNuevo);
+      const difTotal = difMensual * (anios * 12);
+
+      ahorroTotalEl.textContent = formatMXN(difTotal);
+      ahorroMensualEl.textContent = `Reducción estimada de ~${formatMXN(difMensual)} al mes con tasa ref. 8.80%`;
+    }
+
+    function enviarSimulacionWhatsApp() {
+      const saldo = formatMXN(parseFloat(saldoRange.value));
+      const tasa = parseFloat(tasaRange.value).toFixed(2) + '%';
+      const anios = plazoSelect.value;
+      const ahorro = ahorroTotalEl.textContent;
+
+      const mensaje = `Hola Yazmin, usé el simulador de tu página:\n• Saldo actual: ${saldo}\n• Tasa actual: ${tasa}\n• Plazo restante: ${anios} años\n• Ahorro estimado: ${ahorro}\n\nMe gustaría enviarte mi último estado de cuenta para revisar opciones reales.`;
+      const url = `https://wa.me/525514076550?text=${encodeURIComponent(mensaje)}`;
+      window.open(url, '_blank');
+    }
+
+    saldoRange.addEventListener('input', actualizarSimulador);
+    tasaRange.addEventListener('input', actualizarSimulador);
+    plazoSelect.addEventListener('change', actualizarSimulador);
+
+    // Inicializar al cargar
+    actualizarSimulador();
+  </script>
+</body>
+</html>
